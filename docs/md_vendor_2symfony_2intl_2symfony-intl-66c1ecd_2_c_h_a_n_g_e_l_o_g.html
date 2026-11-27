@@ -1,0 +1,168 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Yabontiap: CHANGELOG</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Yabontiap
+   </div>
+   <div id="projectbrief">un site culinaire</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": false,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Recherche" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div><div class="header">
+  <div class="headertitle"><div class="title">CHANGELOG </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><h1 class="doxsection"><a class="anchor" id="autotoc_md378"></a>
+7.1</h1>
+<ul>
+<li>Move all emoji code &amp; data to a new <span class="tt">symfony/emoji</span> component</li>
+<li>Deprecate <span class="tt">EmojiTransliterator</span> in favor of <span class="tt">Symfony\Component\Emoji\EmojiTransliterator</span></li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md379"></a>
+6.4</h1>
+<ul>
+<li>Add support for ISO-3166-1 numeric codes with <span class="tt">Countries::getNumericCode()</span>, <span class="tt">Countries::getNumericCodes()</span>, <span class="tt">Countries::numericCodeExists()</span> and <span class="tt">Countries::getAlpha2FromNumeric()</span></li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md380"></a>
+6.3</h1>
+<ul>
+<li>Add the special <span class="tt">strip</span> locale to <span class="tt">EmojiTransliterator</span> to strip all emojis from a string</li>
+<li>Add <span class="tt">compress</span> script to compress the <span class="tt">Resources/data</span> directory when disk space matters</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md381"></a>
+6.2</h1>
+<ul>
+<li>Add <span class="tt">EmojiTransliterator</span> to translate emoji to many locales</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md382"></a>
+6.0</h1>
+<ul>
+<li>Remove <span class="tt">DateFormatter\*</span>, <span class="tt">Collator</span>, <span class="tt">NumberFormatter</span>, <span class="tt">Locale</span>, <span class="tt">IntlGlobals</span>, <span class="tt">MethodArgumentNotImplementedException</span>, <span class="tt">MethodArgumentValueNotImplementedException</span>, <span class="tt">MethodNotImplementedException</span>and <span class="tt">NotImplementedException</span> classes, use symfony/polyfill-intl-icu ^1.21 instead</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md383"></a>
+5.3</h1>
+<ul>
+<li>Add <span class="tt">Currencies::getCashFractionDigits()</span> and <span class="tt">Currencies::getCashRoundingIncrement()</span></li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md384"></a>
+5.0.0</h1>
+<ul>
+<li>removed <span class="tt">ResourceBundle</span> namespace</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md385"></a>
+4.4.0</h1>
+<ul>
+<li>excluded language code <span class="tt">root</span></li>
+<li>added to both <span class="tt">Countries</span> and <span class="tt">Languages</span> the methods <span class="tt">getAlpha3Codes</span>, <span class="tt">getAlpha3Code</span>, <span class="tt">getAlpha2Code</span>, <span class="tt">alpha3CodeExists</span>, <span class="tt">getAlpha3Name</span> and <span class="tt">getAlpha3Names</span></li>
+<li>excluded localized languages (e.g. <span class="tt">en_US</span>) from <span class="tt">Languages</span> in <span class="tt">getLanguageCodes()</span> and <span class="tt">getNames()</span></li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md386"></a>
+4.3.0</h1>
+<ul>
+<li>deprecated <span class="tt">ResourceBundle</span> namespace</li>
+<li>added <span class="tt">Currencies</span> in favor of <span class="tt">Intl::getCurrencyBundle()</span></li>
+<li>added <span class="tt">Languages</span> and <span class="tt">Scripts</span> in favor of <span class="tt">Intl::getLanguageBundle()</span></li>
+<li>added <span class="tt">Locales</span> in favor of <span class="tt">Intl::getLocaleBundle()</span></li>
+<li>added <span class="tt">Countries</span> in favor of <span class="tt">Intl::getRegionBundle()</span></li>
+<li>added <span class="tt">Timezones</span></li>
+<li>made country codes ISO 3166 compliant</li>
+<li>excluded script code <span class="tt">Zzzz</span></li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md387"></a>
+4.2.0</h1>
+<ul>
+<li>excluded language codes <span class="tt">mis</span>, <span class="tt">mul</span>, <span class="tt">und</span> and <span class="tt">zxx</span> </li>
+</ul>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>
